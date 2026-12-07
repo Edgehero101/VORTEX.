@@ -1,0 +1,13 @@
+{
+  "name": "vortex-ytdownloader",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vortex - animated YouTube downloader (MP4 / MP3 up to 4K) with a real zero-dependency Node backend powered by yt-dlp.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "server": "node server.js",
+    "setup": "node setup.js"
+  },
+  "engines": { "node": ">=18" }
+}
